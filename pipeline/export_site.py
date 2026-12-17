@@ -87,6 +87,12 @@ def r(x, n=2):
     return None if x is None or (isinstance(x, float) and math.isnan(x)) else round(float(x), n)
 
 
+def holdout_runs() -> int:
+    """连板模型回测期跑过几次,以运行记录为准(docs/holdout/RUN_LOG.json)。"""
+    p = C.ROOT / "docs" / "holdout" / "RUN_LOG.json"
+    return len(json.loads(p.read_text(encoding="utf-8"))) if p.exists() else 0
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     t = pd.read_parquet(C.DATA / "research_preds.parquet")
@@ -215,7 +221,7 @@ def main() -> int:
         "updated_at": datetime.now().isoformat(timespec="seconds"),
         "dates": [str(d)[:10] for d in dates], "versions": VERSIONS, "default_version": "ml",
         "periods": {"research": [str(dates[0])[:10], str(dates[-1])[:10]], "holdout": None, "live": None},
-        "holdout_runs": 0, "min_score": C.MIN_SCORE, "max_picks": C.MAX_PICKS,
+        "holdout_runs": holdout_runs(), "min_score": C.MIN_SCORE, "max_picks": C.MAX_PICKS,
         "sectors": {k: {"zh": v[0], "en": v[1]} for k, v in SECTORS.items()},
         "indicators": [{"key": c, "zh": INDICATORS.get(c, (c, c))[0], "en": INDICATORS.get(c, (c, c))[1]} for c in ind_cols],
         "costs": {"commission": C.COMMISSION, "slippage": C.SLIPPAGE, "stamp_duty": C.STAMP_DUTY_NEW},

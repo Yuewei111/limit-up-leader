@@ -95,8 +95,8 @@ const dict = {
   period_holdout: ["回测期", "Hold-out period"],
   period_live: ["上线后", "Live"],
   period_note_research: [
-    "测算期是 2016 至 2022 年。这里展示其中 2019 至 2022 年的预测:每一年都只用它之前的数据训练,2016 至 2018 年只用来训练第一个模型,所以没有预测可展示。回测期(2023 年起)尚未运行。",
-    "The research period is 2016–2022. Shown here are the predictions for 2019–2022: each year is predicted by a model trained only on earlier years, and 2016–2018 serve only to train the first model, so they have no predictions to show. The hold-out test (2023 onward) has not been run yet.",
+    "测算期是 2016 至 2022 年。这里展示其中 2019 至 2022 年的预测:每一年都只用它之前的数据训练,2016 至 2018 年只用来训练第一个模型,所以没有预测可展示。回测期(2023 年 1 月至 2026 年 10 月)已在 2026-11-17 跑过一次,结果通过:命中率规则版 55.7%、机器学习版 57.4%,同期全部涨停股 23.6%。回测期的逐日记录还没接入网站,详见项目仓库的 docs/03。",
+    "The research period is 2016–2022. Shown here are the predictions for 2019–2022: each year is predicted by a model trained only on earlier years, and 2016–2018 serve only to train the first model, so they have no predictions to show. The hold-out test (Jan 2023 – Oct 2026) was run once on 2026-11-17 and passed: hit rate 55.7% (rule) and 57.4% (ML) vs 23.6% for all limit-up stocks. Its day-by-day records are not on this site yet; see docs/03 in the repository.",
   ],
   // 概览
   thermo: ["情绪温度计", "Sentiment gauge"],
@@ -207,8 +207,8 @@ const dict = {
     "A separate model from the streak scores: it looks for high-volume up days, buys on a breakout the next day, and tests four exit rules. Result: no excess over the market.",
   ],
   b_banner: [
-    "测算期是 2016 至 2022 年。以下是其中 2019 至 2022 年的检验结果:每一年都只用它之前的数据训练,2016 至 2018 年只用来训练第一个模型。规格是在测算期里反复试出来的,所以这些数字偏乐观。回测期(2023 年起)尚未运行。",
-    "The research period is 2016–2022. These are the results for 2019–2022: each year is predicted by a model trained only on earlier years, and 2016–2018 serve only to train the first model. The rules were tuned on this same period, so the figures are optimistic. The hold-out test (2023 onward) has not been run yet.",
+    "测算期是 2016 至 2022 年。以下是其中 2019 至 2022 年的检验结果:每一年都只用它之前的数据训练,2016 至 2018 年只用来训练第一个模型。规格是在测算期里反复试出来的,所以这些数字偏乐观。回测期(2023 年 1 月至 2026 年 10 月)已在 2026-11-17 跑过,结果没有通过:主要候选 B20 相对中证 1000 每笔超额 −0.23%(t 值 −0.46)。回测期明细还没接入网站,详见项目仓库的 docs/03。",
+    "The research period is 2016–2022. These are the results for 2019–2022: each year is predicted by a model trained only on earlier years, and 2016–2018 serve only to train the first model. The rules were tuned on this same period, so the figures are optimistic. The hold-out test (Jan 2023 – Oct 2026) was run on 2026-11-17 and failed: the main candidate B20 had −0.23% net excess per trade over the CSI 1000 (t = −0.46). Its details are not on this site yet; see docs/03 in the repository.",
   ],
   b_vs_title: ["先看结论:它没有跑赢市场", "The verdict first: it does not beat the market"],
   b_vs_text: [
