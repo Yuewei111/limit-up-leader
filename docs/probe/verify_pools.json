@@ -1,0 +1,1072 @@
+{
+  "summary": [
+    {
+      "日期": "20261021",
+      "池(主板)": 44,
+      "还原": 44,
+      "只在池里": 0,
+      "只在还原里": 0,
+      "连板数不同": 0,
+      "炸板池": 18,
+      "还原炸板": 24,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 6
+    },
+    {
+      "日期": "20261022",
+      "池(主板)": 30,
+      "还原": 30,
+      "只在池里": 0,
+      "只在还原里": 0,
+      "连板数不同": 0,
+      "炸板池": 20,
+      "还原炸板": 23,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 3
+    },
+    {
+      "日期": "20261023",
+      "池(主板)": 64,
+      "还原": 66,
+      "只在池里": 0,
+      "只在还原里": 2,
+      "连板数不同": 0,
+      "炸板池": 11,
+      "还原炸板": 18,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 7
+    },
+    {
+      "日期": "20261026",
+      "池(主板)": 47,
+      "还原": 51,
+      "只在池里": 0,
+      "只在还原里": 4,
+      "连板数不同": 0,
+      "炸板池": 18,
+      "还原炸板": 22,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 4
+    },
+    {
+      "日期": "20261027",
+      "池(主板)": 36,
+      "还原": 39,
+      "只在池里": 0,
+      "只在还原里": 3,
+      "连板数不同": 0,
+      "炸板池": 26,
+      "还原炸板": 27,
+      "炸板只在池里": 2,
+      "炸板只在还原里": 3
+    },
+    {
+      "日期": "20261028",
+      "池(主板)": 59,
+      "还原": 61,
+      "只在池里": 0,
+      "只在还原里": 2,
+      "连板数不同": 0,
+      "炸板池": 49,
+      "还原炸板": 49,
+      "炸板只在池里": 1,
+      "炸板只在还原里": 1
+    },
+    {
+      "日期": "20261029",
+      "池(主板)": 38,
+      "还原": 38,
+      "只在池里": 0,
+      "只在还原里": 0,
+      "连板数不同": 0,
+      "炸板池": 23,
+      "还原炸板": 25,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 2
+    },
+    {
+      "日期": "20261030",
+      "池(主板)": 42,
+      "还原": 43,
+      "只在池里": 0,
+      "只在还原里": 1,
+      "连板数不同": 0,
+      "炸板池": 24,
+      "还原炸板": 25,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 1
+    },
+    {
+      "日期": "20261102",
+      "池(主板)": 108,
+      "还原": 114,
+      "只在池里": 0,
+      "只在还原里": 6,
+      "连板数不同": 0,
+      "炸板池": 22,
+      "还原炸板": 28,
+      "炸板只在池里": 1,
+      "炸板只在还原里": 7
+    },
+    {
+      "日期": "20261103",
+      "池(主板)": 47,
+      "还原": 50,
+      "只在池里": 0,
+      "只在还原里": 3,
+      "连板数不同": 0,
+      "炸板池": 30,
+      "还原炸板": 34,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 4
+    },
+    {
+      "日期": "20261104",
+      "池(主板)": 96,
+      "还原": 100,
+      "只在池里": 0,
+      "只在还原里": 4,
+      "连板数不同": 0,
+      "炸板池": 30,
+      "还原炸板": 33,
+      "炸板只在池里": 1,
+      "炸板只在还原里": 4
+    },
+    {
+      "日期": "20261105",
+      "池(主板)": 71,
+      "还原": 73,
+      "只在池里": 0,
+      "只在还原里": 2,
+      "连板数不同": 0,
+      "炸板池": 43,
+      "还原炸板": 45,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 2
+    },
+    {
+      "日期": "20261106",
+      "池(主板)": 29,
+      "还原": 30,
+      "只在池里": 0,
+      "只在还原里": 1,
+      "连板数不同": 0,
+      "炸板池": 12,
+      "还原炸板": 15,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 3
+    },
+    {
+      "日期": "20261109",
+      "池(主板)": 50,
+      "还原": 54,
+      "只在池里": 0,
+      "只在还原里": 4,
+      "连板数不同": 0,
+      "炸板池": 38,
+      "还原炸板": 44,
+      "炸板只在池里": 1,
+      "炸板只在还原里": 7
+    },
+    {
+      "日期": "20261110",
+      "池(主板)": 84,
+      "还原": 86,
+      "只在池里": 0,
+      "只在还原里": 2,
+      "连板数不同": 0,
+      "炸板池": 15,
+      "还原炸板": 16,
+      "炸板只在池里": 0,
+      "炸板只在还原里": 1
+    }
+  ],
+  "details": {
+    "20261021": {
+      "only_pool": [],
+      "only_rule": [],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "600289",
+          "name": "ST信通",
+          "close": 5.08,
+          "limit_price": 5.18,
+          "pct_chg": 7.86
+        },
+        {
+          "code": "000576",
+          "name": "甘化科工",
+          "close": 9.73,
+          "limit_price": 10.09,
+          "pct_chg": 6.11
+        },
+        {
+          "code": "001323",
+          "name": "慕思股份",
+          "close": 20.9,
+          "limit_price": 24.45,
+          "pct_chg": -5.98
+        },
+        {
+          "code": "002177",
+          "name": "御银股份",
+          "close": 5.66,
+          "limit_price": 6.02,
+          "pct_chg": 3.47
+        },
+        {
+          "code": "002581",
+          "name": "*ST未名",
+          "close": 5.1,
+          "limit_price": 5.12,
+          "pct_chg": 9.68
+        },
+        {
+          "code": "002722",
+          "name": "物产金轮",
+          "close": 13.08,
+          "limit_price": 13.85,
+          "pct_chg": 3.89
+        }
+      ]
+    },
+    "20261022": {
+      "only_pool": [],
+      "only_rule": [],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "600802",
+          "name": "福建水泥",
+          "close": 7.02,
+          "limit_price": 7.74,
+          "pct_chg": -0.28
+        },
+        {
+          "code": "601778",
+          "name": "晶科科技",
+          "close": 3.71,
+          "limit_price": 3.87,
+          "pct_chg": 5.4
+        },
+        {
+          "code": "002368",
+          "name": "太极股份",
+          "close": 15.33,
+          "limit_price": 16.14,
+          "pct_chg": 4.5
+        }
+      ]
+    },
+    "20261023": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600187",
+          "name": "*ST国中",
+          "close": 1.16,
+          "preclose": 1.05,
+          "limit_price": 1.16,
+          "pct_chg": 10.48,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "600745",
+          "name": "*ST闻泰",
+          "close": 11.58,
+          "preclose": 10.53,
+          "limit_price": 11.58,
+          "pct_chg": 9.97,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "600293",
+          "name": "三峡新材",
+          "close": 4.91,
+          "limit_price": 5.75,
+          "pct_chg": -6.12
+        },
+        {
+          "code": "600419",
+          "name": "天润乳业",
+          "close": 9.07,
+          "limit_price": 9.22,
+          "pct_chg": 8.23
+        },
+        {
+          "code": "603211",
+          "name": "晋拓股份",
+          "close": 19.36,
+          "limit_price": 19.86,
+          "pct_chg": 7.26
+        },
+        {
+          "code": "603893",
+          "name": "瑞芯微",
+          "close": 214.04,
+          "limit_price": 216.48,
+          "pct_chg": 8.76
+        },
+        {
+          "code": "605089",
+          "name": "味知香",
+          "close": 24.48,
+          "limit_price": 26.13,
+          "pct_chg": 3.07
+        },
+        {
+          "code": "002561",
+          "name": "徐家汇",
+          "close": 7.35,
+          "limit_price": 7.82,
+          "pct_chg": 3.38
+        },
+        {
+          "code": "002587",
+          "name": "奥拓电子",
+          "close": 5.89,
+          "limit_price": 6.27,
+          "pct_chg": 3.33
+        }
+      ]
+    },
+    "20261026": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600180",
+          "name": "*ST瑞茂",
+          "close": 1.23,
+          "preclose": 1.12,
+          "limit_price": 1.23,
+          "pct_chg": 9.82,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "600476",
+          "name": "*ST湘邮",
+          "close": 10.37,
+          "preclose": 9.43,
+          "limit_price": 10.37,
+          "pct_chg": 9.97,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "603021",
+          "name": "*ST华鹏",
+          "close": 3.81,
+          "preclose": 3.46,
+          "limit_price": 3.81,
+          "pct_chg": 10.12,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "000639",
+          "name": "ST西王",
+          "close": 1.78,
+          "preclose": 1.62,
+          "limit_price": 1.78,
+          "pct_chg": 9.88,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "002606",
+          "name": "大连电瓷",
+          "close": 12.49,
+          "limit_price": 13.3,
+          "pct_chg": 3.31
+        },
+        {
+          "code": "002691",
+          "name": "*ST冀凯",
+          "close": 4.18,
+          "limit_price": 4.25,
+          "pct_chg": 8.29
+        },
+        {
+          "code": "002694",
+          "name": "*ST顾地",
+          "close": 3.03,
+          "limit_price": 3.18,
+          "pct_chg": 4.84
+        },
+        {
+          "code": "003032",
+          "name": "传智教育",
+          "close": 8.02,
+          "limit_price": 8.66,
+          "pct_chg": 1.91
+        }
+      ]
+    },
+    "20261027": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600826",
+          "name": "兰生股份",
+          "close": 9.04,
+          "preclose": 8.22,
+          "limit_price": 9.04,
+          "pct_chg": 9.98,
+          "eligible": true,
+          "streak": 2
+        },
+        {
+          "code": "600865",
+          "name": "百大集团",
+          "close": 12.62,
+          "preclose": 11.47,
+          "limit_price": 12.62,
+          "pct_chg": 10.03,
+          "eligible": true,
+          "streak": 1
+        },
+        {
+          "code": "603843",
+          "name": "*ST正平",
+          "close": 4.97,
+          "preclose": 4.52,
+          "limit_price": 4.97,
+          "pct_chg": 9.96,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [
+        {
+          "code": "600826",
+          "name": "兰生股份"
+        },
+        {
+          "code": "600865",
+          "name": "百大集团"
+        }
+      ],
+      "zb_only_rule": [
+        {
+          "code": "002520",
+          "name": "日发精机",
+          "close": 6.17,
+          "limit_price": 6.61,
+          "pct_chg": 2.66
+        },
+        {
+          "code": "002726",
+          "name": "ST龙大",
+          "close": 1.92,
+          "limit_price": 2.0,
+          "pct_chg": 5.49
+        },
+        {
+          "code": "002795",
+          "name": "永和智控",
+          "close": 7.27,
+          "limit_price": 7.59,
+          "pct_chg": 5.36
+        }
+      ]
+    },
+    "20261028": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "605488",
+          "name": "福莱新材",
+          "close": 48.61,
+          "preclose": 44.19,
+          "limit_price": 48.61,
+          "pct_chg": 10.0,
+          "eligible": true,
+          "streak": 1
+        },
+        {
+          "code": "002816",
+          "name": "*ST和科",
+          "close": 17.94,
+          "preclose": 16.31,
+          "limit_price": 17.94,
+          "pct_chg": 9.99,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [
+        {
+          "code": "605488",
+          "name": "福莱新材"
+        }
+      ],
+      "zb_only_rule": [
+        {
+          "code": "603758",
+          "name": "秦安股份",
+          "close": 11.3,
+          "limit_price": 11.8,
+          "pct_chg": 5.31
+        }
+      ]
+    },
+    "20261029": {
+      "only_pool": [],
+      "only_rule": [],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "600107",
+          "name": "*ST尔雅",
+          "close": 5.23,
+          "limit_price": 5.39,
+          "pct_chg": 6.73
+        },
+        {
+          "code": "002173",
+          "name": "创新医疗",
+          "close": 16.64,
+          "limit_price": 17.85,
+          "pct_chg": 2.53
+        }
+      ]
+    },
+    "20261030": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600745",
+          "name": "*ST闻泰",
+          "close": 11.4,
+          "preclose": 10.36,
+          "limit_price": 11.4,
+          "pct_chg": 10.04,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "001400",
+          "name": "江顺科技",
+          "close": 97.21,
+          "limit_price": 101.38,
+          "pct_chg": 5.48
+        }
+      ]
+    },
+    "20261102": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600302",
+          "name": "ST标准",
+          "close": 6.08,
+          "preclose": 5.53,
+          "limit_price": 6.08,
+          "pct_chg": 9.95,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "600363",
+          "name": "ST联光",
+          "close": 8.81,
+          "preclose": 8.01,
+          "limit_price": 8.81,
+          "pct_chg": 9.99,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "600537",
+          "name": "*ST亿晶",
+          "close": 1.4,
+          "preclose": 1.27,
+          "limit_price": 1.4,
+          "pct_chg": 10.24,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "600734",
+          "name": "*ST实达",
+          "close": 1.74,
+          "preclose": 1.58,
+          "limit_price": 1.74,
+          "pct_chg": 10.13,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "000917",
+          "name": "电广传媒",
+          "close": 6.59,
+          "preclose": 5.99,
+          "limit_price": 6.59,
+          "pct_chg": 10.02,
+          "eligible": true,
+          "streak": 1
+        },
+        {
+          "code": "002634",
+          "name": "*ST棒杰",
+          "close": 4.15,
+          "preclose": 3.77,
+          "limit_price": 4.15,
+          "pct_chg": 10.08,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [
+        {
+          "code": "000917",
+          "name": "电广传媒"
+        }
+      ],
+      "zb_only_rule": [
+        {
+          "code": "600643",
+          "name": "爱建集团",
+          "close": 4.33,
+          "limit_price": 4.5,
+          "pct_chg": 5.87
+        },
+        {
+          "code": "600793",
+          "name": "宜宾纸业",
+          "close": 13.97,
+          "limit_price": 14.45,
+          "pct_chg": 6.32
+        },
+        {
+          "code": "603236",
+          "name": "移远通信",
+          "close": 65.55,
+          "limit_price": 66.33,
+          "pct_chg": 8.71
+        },
+        {
+          "code": "000610",
+          "name": "*ST西旅",
+          "close": 6.79,
+          "limit_price": 6.86,
+          "pct_chg": 8.81
+        },
+        {
+          "code": "002620",
+          "name": "*ST瑞和",
+          "close": 5.03,
+          "limit_price": 5.07,
+          "pct_chg": 9.11
+        },
+        {
+          "code": "002667",
+          "name": "*ST威领",
+          "close": 23.89,
+          "limit_price": 23.97,
+          "pct_chg": 9.64
+        },
+        {
+          "code": "002878",
+          "name": "元隆雅图",
+          "close": 13.84,
+          "limit_price": 14.11,
+          "pct_chg": 7.87
+        }
+      ]
+    },
+    "20261103": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600537",
+          "name": "*ST亿晶",
+          "close": 1.54,
+          "preclose": 1.4,
+          "limit_price": 1.54,
+          "pct_chg": 10.0,
+          "eligible": false,
+          "streak": 2
+        },
+        {
+          "code": "600734",
+          "name": "*ST实达",
+          "close": 1.91,
+          "preclose": 1.74,
+          "limit_price": 1.91,
+          "pct_chg": 9.77,
+          "eligible": false,
+          "streak": 2
+        },
+        {
+          "code": "000838",
+          "name": "*ST发展",
+          "close": 1.55,
+          "preclose": 1.41,
+          "limit_price": 1.55,
+          "pct_chg": 9.93,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "000037",
+          "name": "深南电A",
+          "close": 8.61,
+          "limit_price": 9.66,
+          "pct_chg": -1.94
+        },
+        {
+          "code": "000417",
+          "name": "合百集团",
+          "close": 5.96,
+          "limit_price": 6.9,
+          "pct_chg": -4.94
+        },
+        {
+          "code": "000610",
+          "name": "*ST西旅",
+          "close": 7.29,
+          "limit_price": 7.47,
+          "pct_chg": 7.36
+        },
+        {
+          "code": "000701",
+          "name": "厦门信达",
+          "close": 6.16,
+          "limit_price": 6.44,
+          "pct_chg": 5.3
+        }
+      ]
+    },
+    "20261104": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600180",
+          "name": "*ST瑞茂",
+          "close": 1.03,
+          "preclose": 0.94,
+          "limit_price": 1.03,
+          "pct_chg": 9.57,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "600537",
+          "name": "*ST亿晶",
+          "close": 1.69,
+          "preclose": 1.54,
+          "limit_price": 1.69,
+          "pct_chg": 9.74,
+          "eligible": false,
+          "streak": 3
+        },
+        {
+          "code": "603067",
+          "name": "振华股份",
+          "close": 23.8,
+          "preclose": 21.64,
+          "limit_price": 23.8,
+          "pct_chg": 9.98,
+          "eligible": true,
+          "streak": 1
+        },
+        {
+          "code": "603595",
+          "name": "ST东尼",
+          "close": 26.48,
+          "preclose": 24.07,
+          "limit_price": 26.48,
+          "pct_chg": 10.01,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [
+        {
+          "code": "603067",
+          "name": "振华股份"
+        }
+      ],
+      "zb_only_rule": [
+        {
+          "code": "603236",
+          "name": "移远通信",
+          "close": 74.0,
+          "limit_price": 74.47,
+          "pct_chg": 9.31
+        },
+        {
+          "code": "603989",
+          "name": "艾华集团",
+          "close": 24.33,
+          "limit_price": 24.38,
+          "pct_chg": 9.79
+        },
+        {
+          "code": "000821",
+          "name": "ST京机",
+          "close": 6.8,
+          "limit_price": 7.0,
+          "pct_chg": 6.92
+        },
+        {
+          "code": "002842",
+          "name": "翔鹭钨业",
+          "close": 24.25,
+          "limit_price": 24.62,
+          "pct_chg": 8.36
+        }
+      ]
+    },
+    "20261105": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600537",
+          "name": "*ST亿晶",
+          "close": 1.86,
+          "preclose": 1.69,
+          "limit_price": 1.86,
+          "pct_chg": 10.06,
+          "eligible": false,
+          "streak": 4
+        },
+        {
+          "code": "603959",
+          "name": "ST百利",
+          "close": 4.0,
+          "preclose": 3.64,
+          "limit_price": 4.0,
+          "pct_chg": 9.89,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "002741",
+          "name": "光华科技",
+          "close": 20.38,
+          "limit_price": 21.22,
+          "pct_chg": 5.65
+        },
+        {
+          "code": "002759",
+          "name": "ST天际",
+          "close": 11.74,
+          "limit_price": 11.95,
+          "pct_chg": 8.1
+        }
+      ]
+    },
+    "20261106": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600537",
+          "name": "*ST亿晶",
+          "close": 2.05,
+          "preclose": 1.86,
+          "limit_price": 2.05,
+          "pct_chg": 10.22,
+          "eligible": false,
+          "streak": 5
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "600637",
+          "name": "东方明珠",
+          "close": 8.08,
+          "limit_price": 8.48,
+          "pct_chg": 4.8
+        },
+        {
+          "code": "002903",
+          "name": "宇环数控",
+          "close": 26.8,
+          "limit_price": 27.61,
+          "pct_chg": 6.77
+        },
+        {
+          "code": "002992",
+          "name": "宝明科技",
+          "close": 32.69,
+          "limit_price": 34.65,
+          "pct_chg": 3.78
+        }
+      ]
+    },
+    "20261109": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "603843",
+          "name": "*ST正平",
+          "close": 4.92,
+          "preclose": 4.47,
+          "limit_price": 4.92,
+          "pct_chg": 10.07,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "000669",
+          "name": "ST金鸿",
+          "close": 3.66,
+          "preclose": 3.33,
+          "limit_price": 3.66,
+          "pct_chg": 9.91,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "close": 4.37,
+          "preclose": 3.97,
+          "limit_price": 4.37,
+          "pct_chg": 10.08,
+          "eligible": true,
+          "streak": 3
+        },
+        {
+          "code": "002323",
+          "name": "*ST雅博",
+          "close": 1.19,
+          "preclose": 1.08,
+          "limit_price": 1.19,
+          "pct_chg": 10.19,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [
+        {
+          "code": "002086",
+          "name": "东方海洋"
+        }
+      ],
+      "zb_only_rule": [
+        {
+          "code": "600371",
+          "name": "万向德农",
+          "close": 13.51,
+          "limit_price": 13.63,
+          "pct_chg": 9.04
+        },
+        {
+          "code": "600889",
+          "name": "*ST京化",
+          "close": 12.61,
+          "limit_price": 12.86,
+          "pct_chg": 7.87
+        },
+        {
+          "code": "603103",
+          "name": "横店影视",
+          "close": 17.33,
+          "limit_price": 18.7,
+          "pct_chg": 1.94
+        },
+        {
+          "code": "603378",
+          "name": "*ST亚士",
+          "close": 4.14,
+          "limit_price": 4.29,
+          "pct_chg": 6.15
+        },
+        {
+          "code": "603709",
+          "name": "中源家居",
+          "close": 10.33,
+          "limit_price": 11.72,
+          "pct_chg": -3.0
+        },
+        {
+          "code": "603778",
+          "name": "国晟科技",
+          "close": 7.16,
+          "limit_price": 7.9,
+          "pct_chg": -0.28
+        },
+        {
+          "code": "002827",
+          "name": "高争民爆",
+          "close": 63.34,
+          "limit_price": 67.09,
+          "pct_chg": 3.85
+        }
+      ]
+    },
+    "20261110": {
+      "only_pool": [],
+      "only_rule": [
+        {
+          "code": "600530",
+          "name": "ST交昂",
+          "close": 4.43,
+          "preclose": 4.03,
+          "limit_price": 4.43,
+          "pct_chg": 9.93,
+          "eligible": false,
+          "streak": 1
+        },
+        {
+          "code": "002501",
+          "name": "*ST利源",
+          "close": 1.2,
+          "preclose": 1.09,
+          "limit_price": 1.2,
+          "pct_chg": 10.09,
+          "eligible": false,
+          "streak": 1
+        }
+      ],
+      "streak_diff": [],
+      "zb_only_pool": [],
+      "zb_only_rule": [
+        {
+          "code": "002565",
+          "name": "顺灏股份",
+          "close": 11.29,
+          "limit_price": 11.59,
+          "pct_chg": 7.12
+        }
+      ]
+    }
+  }
+}

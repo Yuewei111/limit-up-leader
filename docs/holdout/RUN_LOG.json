@@ -1,0 +1,11 @@
+[
+  {
+    "at": "2026-11-17T15:27:26",
+    "reason": "模型定稿后的第一次回测",
+    "model_sha256": {
+      "rule_v1.json": "cd6b5e19ee017a5069da8685d871dc21eeb5cde5ab5cc146845aeb3f0c0bec6e",
+      "ml_v1.joblib": "93d9a378a4c7e8ca974b2e2c8fa50bbc03d8e6778759fc2d30bd033d7746e70c"
+    },
+    "model_trained_at": "2026-11-17T15:24:24"
+  }
+]

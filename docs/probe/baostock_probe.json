@@ -1,0 +1,251 @@
+{
+  "run_at": "2026-11-10T14:50:13",
+  "kline_2016": {
+    "rows": 20,
+    "columns": [
+      "date",
+      "code",
+      "open",
+      "high",
+      "low",
+      "close",
+      "preclose",
+      "volume",
+      "amount",
+      "turn",
+      "tradestatus",
+      "pctChg",
+      "isST"
+    ],
+    "head": [
+      {
+        "date": "2016-01-04",
+        "code": "sz.000001",
+        "open": "12.0000",
+        "high": "12.0300",
+        "low": "11.2300",
+        "close": "11.3300",
+        "preclose": "11.9900",
+        "volume": "56349787",
+        "amount": "660376160.0000",
+        "turn": "0.477377",
+        "tradestatus": "1",
+        "pctChg": "-5.504600",
+        "isST": "0"
+      },
+      {
+        "date": "2016-01-05",
+        "code": "sz.000001",
+        "open": "11.2700",
+        "high": "11.5700",
+        "low": "11.1500",
+        "close": "11.4000",
+        "preclose": "11.3300",
+        "volume": "66326995",
+        "amount": "755531360.0000",
+        "turn": "0.561900",
+        "tradestatus": "1",
+        "pctChg": "0.617800",
+        "isST": "0"
+      },
+      {
+        "date": "2016-01-06",
+        "code": "sz.000001",
+        "open": "11.4200",
+        "high": "11.5600",
+        "low": "11.3900",
+        "close": "11.5300",
+        "preclose": "11.4000",
+        "volume": "51570644",
+        "amount": "591698528.0000",
+        "turn": "0.436889",
+        "tradestatus": "1",
+        "pctChg": "1.140400",
+        "isST": "0"
+      }
+    ]
+  },
+  "isST_history": {
+    "sz.000004": {
+      "rows": 2555,
+      "first": "2016-01-04",
+      "last": "2026-07-13",
+      "st_days": 555,
+      "flips": [
+        {
+          "date": "2016-01-04",
+          "isST": "0"
+        },
+        {
+          "date": "2022-05-06",
+          "isST": "1"
+        },
+        {
+          "date": "2023-06-28",
+          "isST": "0"
+        },
+        {
+          "date": "2025-04-30",
+          "isST": "1"
+        },
+        {
+          "date": "2026-06-23",
+          "isST": "0"
+        }
+      ],
+      "seconds": 62.37
+    },
+    "sh.600145": {
+      "rows": 1537,
+      "first": "2016-01-04",
+      "last": "2022-04-28",
+      "st_days": 1517,
+      "flips": [
+        {
+          "date": "2016-01-04",
+          "isST": "1"
+        },
+        {
+          "date": "2022-03-30",
+          "isST": "0"
+        }
+      ],
+      "seconds": 2.52
+    },
+    "sz.002075": {
+      "rows": 2634,
+      "first": "2016-01-04",
+      "last": "2026-11-09",
+      "st_days": 0,
+      "flips": [
+        {
+          "date": "2016-01-04",
+          "isST": "0"
+        }
+      ],
+      "seconds": 11.43
+    },
+    "sh.600519": {
+      "rows": 2634,
+      "first": "2016-01-04",
+      "last": "2026-11-09",
+      "st_days": 0,
+      "flips": [
+        {
+          "date": "2016-01-04",
+          "isST": "0"
+        }
+      ],
+      "seconds": 9.5
+    }
+  },
+  "stock_basic": {
+    "columns": [
+      "code",
+      "code_name",
+      "ipoDate",
+      "outDate",
+      "type",
+      "status"
+    ],
+    "stocks": 5565,
+    "main_board": 3490,
+    "main_board_delisted": 295,
+    "delisted_sample": [
+      {
+        "code": "sh.600001",
+        "code_name": "邯郸钢铁",
+        "ipoDate": "1998-01-22",
+        "outDate": "2009-12-29",
+        "type": "1",
+        "status": "0"
+      },
+      {
+        "code": "sh.600002",
+        "code_name": "齐鲁石化",
+        "ipoDate": "1998-04-08",
+        "outDate": "2006-04-24",
+        "type": "1",
+        "status": "0"
+      },
+      {
+        "code": "sh.600003",
+        "code_name": "ST东北高",
+        "ipoDate": "1999-08-10",
+        "outDate": "2010-02-26",
+        "type": "1",
+        "status": "0"
+      },
+      {
+        "code": "sh.600005",
+        "code_name": "武钢股份",
+        "ipoDate": "1999-08-03",
+        "outDate": "2017-02-14",
+        "type": "1",
+        "status": "0"
+      },
+      {
+        "code": "sh.600065",
+        "code_name": "*ST联谊",
+        "ipoDate": "1997-05-23",
+        "outDate": "2007-12-13",
+        "type": "1",
+        "status": "0"
+      }
+    ]
+  },
+  "delisted_kline": {
+    "code": "sh.600695",
+    "rows": 1566,
+    "last": "2022-06-14"
+  },
+  "all_stock_2016": {
+    "rows": 3564,
+    "columns": [
+      "code",
+      "tradeStatus",
+      "code_name"
+    ]
+  },
+  "industry": {
+    "rows": 5562,
+    "columns": [
+      "updateDate",
+      "code",
+      "code_name",
+      "industry",
+      "industryClassification"
+    ],
+    "head": [
+      {
+        "updateDate": "2026-11-09",
+        "code": "sh.600000",
+        "code_name": "浦发银行",
+        "industry": "J66货币金融服务",
+        "industryClassification": "证监会行业分类"
+      },
+      {
+        "updateDate": "2026-11-09",
+        "code": "sh.600001",
+        "code_name": "邯郸钢铁",
+        "industry": "",
+        "industryClassification": "证监会行业分类"
+      },
+      {
+        "updateDate": "2026-11-09",
+        "code": "sh.600002",
+        "code_name": "齐鲁石化",
+        "industry": "",
+        "industryClassification": "证监会行业分类"
+      }
+    ]
+  },
+  "rule_vs_pool": {
+    "day": "20261109",
+    "pool_total": 54,
+    "pool_main_board": 50,
+    "rule_agree": 50,
+    "one_word": 3,
+    "mismatch": []
+  }
+}

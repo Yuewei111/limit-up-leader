@@ -1,0 +1,9 @@
+akshare==1.20.37
+baostock
+duckdb==2.0.0
+pandas==3.1.1
+pyarrow
+pytest
+scikit-learn==1.9.1
+truststore
+xlrd

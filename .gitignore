@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.duckdb
+*.duckdb.wal
+/data/
+archive/raw/.tmp_*/
+node_modules/
+dist/
+# 第三方付费方法(第二十八至三十轮),作者声明不得转载:脚本、结果和细节只留在本地
+research/*bulldozer*
+docs/research/*bulldozer*
+docs/private/
+# 东方财富涨停池原始快照,不公开转发
+archive/raw/
